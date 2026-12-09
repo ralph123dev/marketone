@@ -45,6 +45,7 @@ export const bestSellers = [
     longDescription:
       'Un ensemble raffiné composé d’une blouse cape plissée bleu nuit à col montant orné d’un détail doré et d’un pantalon tailleur blanc cassé à coupe fluide. Idéal pour vos cérémonies, dîners habillés et rendez-vous professionnels.',
     price: 28500,
+    stock: 9,
     tag: 'Bestseller',
     category: 'femmes',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -61,6 +62,7 @@ export const bestSellers = [
     longDescription:
       'Alliance parfaite entre sobriété et sophistication : un haut sans manches bordeaux structuré par des attaches dorées, accompagné d’un pantalon crème taille haute au drapé asymétrique très flatteur.',
     price: 32500,
+    stock: 6,
     tag: 'Coup de cœur',
     category: 'femmes',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -77,6 +79,7 @@ export const bestSellers = [
     longDescription:
       'Une silhouette urbaine contemporaine réunissant une veste courte zippée en toile chocolat, un débardeur blanc côtelé et une jupe longue fendue. Confortable, moderne et facile à accessoiriser au quotidien.',
     price: 24900,
+    stock: 12,
     tag: 'Essentiel',
     category: 'femmes',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -93,6 +96,7 @@ export const bestSellers = [
     longDescription:
       'Veste blazer croisée gris perle à col châle, sublimée par une fermeture minimaliste en métal brossé. Sa coupe structurée met la silhouette en valeur pour un rendu élégant et affirmé.',
     price: 35900,
+    stock: 7,
     tag: 'Bestseller',
     category: 'hommes',
     sizes: ['S', 'M', 'L', 'XL', 'XXL'],
@@ -109,6 +113,7 @@ export const bestSellers = [
     longDescription:
       'Ensemble deux pièces gris clair composé d’une surchemise à poches plaquées et d’un pantalon droit à cordon discret. Pensé pour offrir une allure soignée et décontractée du matin au soir.',
     price: 29900,
+    stock: 14,
     tag: 'Confort+',
     category: 'hommes',
     sizes: ['M', 'L', 'XL', 'XXL'],
@@ -125,6 +130,7 @@ export const bestSellers = [
     longDescription:
       'Silhouette monochrome intemporelle alliant un polo en maille texturée noire et un pantalon ajusté à pinces. Un indispensable polyvalent pour le bureau comme pour les sorties en soirée.',
     price: 27500,
+    stock: 10,
     tag: 'Intemporel',
     category: 'hommes',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -144,6 +150,7 @@ export const newArrivals = [
     longDescription:
       'Veste croisée bleu denim à revers pointus et poches plaquées. Son tissage texturé apporte caractère et élégance, idéale portée sur une chemise blanche et une cravate ton sur ton.',
     price: 34500,
+    stock: 8,
     tag: 'Nouveau',
     category: 'nouveautes',
     sizes: ['M', 'L', 'XL', 'XXL'],
@@ -160,6 +167,7 @@ export const newArrivals = [
     longDescription:
       'Notre modèle le plus demandé : un costume gris clair à la coupe contemporaine, facile à porter avec un t-shirt blanc et des sneakers pour un style chic décontracté irréprochable.',
     price: 38500,
+    stock: 11,
     tag: 'Nouveau',
     category: 'nouveautes',
     sizes: ['S', 'M', 'L', 'XL', 'XXL'],
@@ -176,6 +184,7 @@ export const newArrivals = [
     longDescription:
       'Surchemise structurée en velours côtelé brun profond avec fermeture à boutons-pression argentés et grandes poches avant. Parfaite en mi-saison sur une tenue habillée ou casual.',
     price: 29500,
+    stock: 5,
     tag: 'Nouveau',
     category: 'nouveautes',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -192,6 +201,7 @@ export const newArrivals = [
     longDescription:
       'Costume deux pièces bleu ciel lumineux doté d’une veste croisée à six boutons dorés et d’un pantalon assorti. Une pièce forte pour les mariages, galas et grandes occasions.',
     price: 42900,
+    stock: 6,
     tag: 'Nouveau',
     category: 'nouveautes',
     sizes: ['M', 'L', 'XL', 'XXL'],
@@ -208,6 +218,7 @@ export const newArrivals = [
     longDescription:
       'Ensemble deux pièces blanc immaculé composé d’un sweat à col montant zippé et d’un pantalon jogging ajusté en molleton épais. Confort premium et allure impeccable.',
     price: 29900,
+    stock: 15,
     tag: 'Nouveau',
     category: 'nouveautes',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -224,6 +235,7 @@ export const newArrivals = [
     longDescription:
       'Tenue de soirée femme en tissu fluide bordeaux comprenant un haut asymétrique drapé tombant avec grâce et un pantalon large parfaitement coupé. Élégance assurée.',
     price: 33500,
+    stock: 9,
     tag: 'Nouveau',
     category: 'nouveautes',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -243,6 +255,7 @@ export const womenProducts = [
     longDescription:
       'Tailleur pantalon noir chic illuminé par des revers satinés et poignets rose poudré. Sa veste cintrée et son pantalon palazzo créent une allure résolument couture et confiante.',
     price: 36500,
+    stock: 8,
     tag: 'Femmes',
     category: 'femmes',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -259,6 +272,7 @@ export const womenProducts = [
     longDescription:
       'Ensemble inspiré du vestiaire tailoring comprenant une chemise blanche à manches bouffantes, un gilet noir cintré et un pantalon fluide noir taille haute à jambes larges.',
     price: 34000,
+    stock: 7,
     tag: 'Femmes',
     category: 'femmes',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -275,6 +289,7 @@ export const womenProducts = [
     longDescription:
       'Un grand classique du vestiaire professionnel : veste tailleur noire structurée à un bouton accompagnée d’une jupe crayon ajustée. Sobriété, tenue parfaite et confort tout au long de la journée.',
     price: 31500,
+    stock: 10,
     tag: 'Femmes',
     category: 'femmes',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -291,6 +306,7 @@ export const womenProducts = [
     longDescription:
       'Ensemble deux pièces bordeaux profond composé d’une veste longue col officier à boutonnage recouvert et d’un pantalon droit assorti. Idéal pour un style élégant et distingué.',
     price: 39900,
+    stock: 5,
     tag: 'Femmes',
     category: 'femmes',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -307,6 +323,7 @@ export const womenProducts = [
     longDescription:
       'Tailleur bordeaux d’exception doté d’une taille haute marquée par trois boutons dorés et d’une coupe droite allongeant la silhouette. Une tenue forte pour vos réunions et événements.',
     price: 38500,
+    stock: 6,
     tag: 'Femmes',
     category: 'femmes',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -323,6 +340,7 @@ export const womenProducts = [
     longDescription:
       'Ensemble pantalon rose bonbon sublimé par des manches fendues façon cape et une ceinture à boucle scintillante. Doux, lumineux et idéal pour briller lors d’une réception.',
     price: 35000,
+    stock: 11,
     tag: 'Femmes',
     category: 'femmes',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -339,6 +357,7 @@ export const womenProducts = [
     longDescription:
       'Tailleur trois pièces beige sable d’une élégance intemporelle, combinant veste cintrée, gilet boutonné et pantalon ajusté. Confection soignée pour une allure prestigieuse.',
     price: 44500,
+    stock: 4,
     tag: 'Femmes',
     category: 'femmes',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -355,6 +374,7 @@ export const womenProducts = [
     longDescription:
       'Duo coordonné bleu glacier comprenant une robe fourreau sans manches ornée de boutons dorés sur le côté et un manteau long fluide assorti. Pensé pour les mariages, dîners et cérémonies.',
     price: 41000,
+    stock: 7,
     tag: 'Femmes',
     category: 'femmes',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -371,6 +391,7 @@ export const womenProducts = [
     longDescription:
       'Tailleur jupe en tweed blanc cassé agrémenté de boutons bijoux dorés et de poches soulignées d’un galon fin. Une pièce haute couture au charme lumineux et raffiné.',
     price: 43000,
+    stock: 6,
     tag: 'Femmes',
     category: 'femmes',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -387,6 +408,7 @@ export const womenProducts = [
     longDescription:
       'Veste noire structurée à col officier et fermeture asymétrique par attaches métalliques argentées, assortie à un pantalon fluide. Minimaliste, sculptural et extrêmement élégant.',
     price: 39000,
+    stock: 9,
     tag: 'Femmes',
     category: 'femmes',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -403,6 +425,7 @@ export const womenProducts = [
     longDescription:
       'Power suit en tweed violet chiné composé d’une veste croisée structurée et d’un pantalon large fluide. Un tombé impeccable qui allie caractère, confort et distinction.',
     price: 42500,
+    stock: 5,
     tag: 'Femmes',
     category: 'femmes',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -419,6 +442,7 @@ export const womenProducts = [
     longDescription:
       'Ensemble blanc ivoire d’une grande finesse avec veste col montant rehaussée de broderies dorées baroques et pantalon droit fluide. Parfait pour une cérémonie ou un événement prestigieux.',
     price: 46000,
+    stock: 4,
     tag: 'Femmes',
     category: 'femmes',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -435,6 +459,7 @@ export const womenProducts = [
     longDescription:
       'Tailleur pantalon couleur prune à veste croisée nouée à la taille par un ruban ton sur ton. Sa coupe fluide offre aisance et élégance du matin jusqu’au soir.',
     price: 37500,
+    stock: 8,
     tag: 'Femmes',
     category: 'femmes',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -451,6 +476,7 @@ export const womenProducts = [
     longDescription:
       'Ensemble tailleur beige crème à revers classiques, souligné à la taille par trois boutons recouverts et un élégant nœud latéral. Douceur des lignes et finition haut de gamme.',
     price: 36900,
+    stock: 10,
     tag: 'Femmes',
     category: 'femmes',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -470,6 +496,7 @@ export const menProducts = [
     longDescription:
       'Ensemble traditionnel moderne prune composé d’une tunique fluide à manches courtes ornée de broderies géométriques noires au col et aux poches, accompagné de son pantalon assorti.',
     price: 34500,
+    stock: 12,
     tag: 'Hommes',
     category: 'hommes',
     sizes: ['M', 'L', 'XL', 'XXL'],
@@ -486,6 +513,7 @@ export const menProducts = [
     longDescription:
       'Costume trois pièces d’apparat bleu ciel comprenant une veste redingote croisée à boutons travaillés, un gilet boutonné, un pantalon ajusté et sa cravate assortie. Idéal pour mariages et cérémonies.',
     price: 54000,
+    stock: 5,
     tag: 'Hommes',
     category: 'hommes',
     sizes: ['M', 'L', 'XL', 'XXL'],
@@ -502,6 +530,7 @@ export const menProducts = [
     longDescription:
       'Ensemble deux pièces bleu roi associant une veste col officier rehaussée d’un empiècement à motifs kente multicolores et un pantalon droit confortable. Une allure fière et soignée.',
     price: 36000,
+    stock: 9,
     tag: 'Hommes',
     category: 'hommes',
     sizes: ['M', 'L', 'XL', 'XXL'],
@@ -518,6 +547,7 @@ export const menProducts = [
     longDescription:
       'Ensemble deux pièces vert émeraude à boutonnage asymétrique doré, sublimé par de fines broderies dorées au col et aux poignets. Parfait pour les grandes réceptions et fêtes.',
     price: 39500,
+    stock: 7,
     tag: 'Hommes',
     category: 'hommes',
     sizes: ['M', 'L', 'XL', 'XXL'],
@@ -534,6 +564,7 @@ export const menProducts = [
     longDescription:
       'Costume croisé slim bleu azur lumineux équipé de boutons dorés et d’une coupe structurée impeccable. Conçu pour se démarquer avec élégance lors des mariages et galas.',
     price: 45900,
+    stock: 6,
     tag: 'Hommes',
     category: 'hommes',
     sizes: ['S', 'M', 'L', 'XL', 'XXL'],
@@ -550,6 +581,7 @@ export const menProducts = [
     longDescription:
       'Smoking de gala trois pièces associant une veste noire à larges revers dorés, un gilet croisé or et un pantalon assorti. Finition luxueuse pour soirées de prestige et tapis rouge.',
     price: 52000,
+    stock: 4,
     tag: 'Hommes',
     category: 'hommes',
     sizes: ['S', 'M', 'L', 'XL', 'XXL'],
@@ -566,6 +598,7 @@ export const menProducts = [
     longDescription:
       'Tenue bordeaux à coupe architecturale dotée d’un col officier brodé d’or, de boutons dorés latéraux et d’une broche chaîne décorative. Confection soignée et silhouette affirmée.',
     price: 41000,
+    stock: 8,
     tag: 'Hommes',
     category: 'hommes',
     sizes: ['M', 'L', 'XL', 'XXL'],
@@ -582,6 +615,7 @@ export const menProducts = [
     longDescription:
       'Ensemble deux pièces contrasté mêlant une veste croisée bordeaux mat à boutons noirs et un pantalon noir slim parfaitement coupé. Moderne, sobre et terriblement chic.',
     price: 44900,
+    stock: 7,
     tag: 'Hommes',
     category: 'hommes',
     sizes: ['S', 'M', 'L', 'XL', 'XXL'],

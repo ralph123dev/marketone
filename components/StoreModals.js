@@ -307,9 +307,23 @@ export default function StoreModals() {
                             <button
                               type="button"
                               className="mo-remove-item"
+                              aria-label="Retirer cet article du panier"
+                              title="Retirer du panier"
                               onClick={() => removeFromCart(product.id, size)}
                             >
-                              Retirer
+                              <svg
+                                width="16"
+                                height="16"
+                                viewBox="0 0 16 16"
+                                fill="none"
+                                stroke="currentColor"
+                                strokeWidth="1.5"
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                                aria-hidden="true"
+                              >
+                                <path d="M2.5 4.5h11M6 4.5V3h4v1.5m2 0-.7 8H4.7l-.7-8m3 2.5v3m2-3v3" />
+                              </svg>
                             </button>
                           </div>
                         </div>

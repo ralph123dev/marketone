@@ -59,37 +59,76 @@ export default function Header() {
             </Link>
           ))}
 
-          <form
-            className="nav-search"
-            role="search"
-            onSubmit={handleSearch}
-            aria-label="Rechercher un article"
-          >
-            <input
-              type="search"
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder="Rechercher un article..."
-              aria-label="Rechercher un article"
-            />
-            <button type="submit" aria-label="Lancer la recherche">
-              <svg
-                width="16"
-                height="16"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden="true"
-              >
-                <circle cx="11" cy="11" r="7" />
-                <line x1="20" y1="20" x2="16.65" y2="16.65" />
-              </svg>
+          <div className="mobile-menu-actions">
+            <button
+              type="button"
+              className="mobile-menu-action-btn"
+              onClick={() => {
+                setOpen(false);
+                openCart();
+              }}
+            >
+              <span>Panier</span>
+              <span className="cart-count">{count}</span>
             </button>
-          </form>
+
+            <a
+              href="#contact"
+              className="mobile-menu-action-link"
+              onClick={() => setOpen(false)}
+            >
+              Contact
+            </a>
+
+            <Link
+              href="/profil"
+              className={`mobile-menu-action-link mobile-menu-profile${pathname === '/profil' ? ' is-active' : ''}`}
+              onClick={() => setOpen(false)}
+            >
+              <Image
+                src={utilisateurIcon}
+                alt=""
+                width={18}
+                height={18}
+                className="profile-icon-img"
+              />
+              <span>
+                {user ? `${user.prenom} ${user.nom}` : 'Mon profil'}
+              </span>
+            </Link>
+          </div>
         </nav>
+
+        <form
+          className="nav-search"
+          role="search"
+          onSubmit={handleSearch}
+          aria-label="Rechercher un article"
+        >
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Rechercher un article..."
+            aria-label="Rechercher un article"
+          />
+          <button type="submit" aria-label="Lancer la recherche">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="7" />
+              <line x1="20" y1="20" x2="16.65" y2="16.65" />
+            </svg>
+          </button>
+        </form>
 
         <div className="header-actions">
           <button
@@ -98,6 +137,21 @@ export default function Header() {
             aria-label={`Panier, ${count} article${count === 1 ? '' : 's'}`}
             onClick={openCart}
           >
+            <svg
+              width="17"
+              height="17"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.9"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <path d="M16 10a4 4 0 0 1-8 0" />
+            </svg>
             <span className="cart-label">Panier</span>
             <span className="cart-count">{count}</span>
           </button>

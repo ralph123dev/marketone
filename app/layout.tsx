@@ -4,7 +4,8 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Market One — Votre marché en un clic",
-  description: "Découvrez une sélection de chaussures choisies avec soin, livrées chez vous.",
+  description:
+    "Découvrez une sélection de tenues et pièces choisies avec soin, livrées chez vous.",
 };
 
 export default function RootLayout({
@@ -14,7 +15,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fr">
-      <body><CartProvider>{children}</CartProvider></body>
+      <body>
+        <CartProvider>{children}</CartProvider>
+      </body>
     </html>
   );
-} 
+}
