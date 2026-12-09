@@ -337,7 +337,7 @@ export default function StoreModals() {
                         Téléphone de contact
                         <input
                           type="tel"
-                          placeholder="Ex : +225 07 00 00 00 00"
+                          placeholder="Ex : +237 6 00 00 00 00"
                           value={phone}
                           onChange={(e) => setPhone(e.target.value)}
                           required

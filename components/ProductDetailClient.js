@@ -340,7 +340,7 @@ export default function ProductDetailClient({ productId }) {
                     Téléphone
                     <input
                       type="tel"
-                      placeholder="Ex : +225 07 00 00 00 00"
+                      placeholder="Ex : +237 6 00 00 00 00"
                       value={orderPhone}
                       onChange={(e) => setOrderPhone(e.target.value)}
                       required
