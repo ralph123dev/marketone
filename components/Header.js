@@ -1,26 +1,148 @@
 'use client';
-import { useState } from 'react';
+
+import { useLayoutEffect, useState } from 'react';
+import Image from 'next/image';
+import Link from 'next/link';
+import { usePathname, useRouter } from 'next/navigation';
+import utilisateurIcon from '@/asstes/utilisateur.png';
 import Logo from './Logo';
 import { useCart } from './CartProvider';
 
-const links = [['Femmes', '#femmes'], ['Hommes', '#hommes'], ['Chaussures', '#meilleures-ventes'], ['Nouveautés', '#nouveautes'], ['Notre histoire', '#histoire']];
+const links = [
+  ['Femmes', '/femmes'],
+  ['Hommes', '/hommes'],
+  ['Nouveautés', '/nouveautes'],
+  ['Enfants', '/enfants'],
+];
 
 export default function Header() {
   const [open, setOpen] = useState(false);
-  const { count } = useCart();
+  const [query, setQuery] = useState('');
+  const pathname = usePathname();
+  const router = useRouter();
+  const { count, openCart, user } = useCart();
+
+  useLayoutEffect(() => {
+    return () => setOpen(false);
+  }, []);
+
+  const handleSearch = (e) => {
+    e.preventDefault();
+    const trimmed = query.trim();
+    setOpen(false);
+    if (!trimmed) {
+      router.push('/recherche');
+      return;
+    }
+    router.push(`/recherche?q=${encodeURIComponent(trimmed)}`);
+  };
 
   return (
     <header className="site-header">
       <div className="header-inner">
-        <a className="brand" href="#accueil" aria-label="Market One, accueil"><Logo height={45} /></a>
-        <nav className={`main-nav${open ? ' is-open' : ''}`} aria-label="Navigation principale">
-          {links.map(([label, href]) => <a href={href} key={label} onClick={() => setOpen(false)}>{label}</a>)}
+        <Link className="brand" href="/" aria-label="Market One, accueil">
+          <Logo height={45} />
+        </Link>
+
+        <nav
+          className={`main-nav${open ? ' is-open' : ''}`}
+          aria-label="Navigation principale"
+        >
+          {links.map(([label, href]) => (
+            <Link
+              href={href}
+              key={label}
+              className={pathname === href ? 'is-active' : undefined}
+              onClick={() => setOpen(false)}
+            >
+              {label}
+            </Link>
+          ))}
+
+          <form
+            className="nav-search"
+            role="search"
+            onSubmit={handleSearch}
+            aria-label="Rechercher un article"
+          >
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Rechercher un article..."
+              aria-label="Rechercher un article"
+            />
+            <button type="submit" aria-label="Lancer la recherche">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="7" />
+                <line x1="20" y1="20" x2="16.65" y2="16.65" />
+              </svg>
+            </button>
+          </form>
         </nav>
+
         <div className="header-actions">
-          <a className="cart-link" href="#meilleures-ventes" aria-label={`Panier, ${count} article${count === 1 ? '' : 's'}`}><span>Panier</span><span className="cart-count">{count}</span></a>
-          <a href="#contact">Contact</a>
+          <button
+            type="button"
+            className="cart-link"
+            aria-label={`Panier, ${count} article${count === 1 ? '' : 's'}`}
+            onClick={openCart}
+          >
+            <span className="cart-label">Panier</span>
+            <span className="cart-count">{count}</span>
+          </button>
+
+          <a href="#contact" className="contact-link">
+            Contact
+          </a>
+
+          <Link
+            href="/profil"
+            className={`profile-link${pathname === '/profil' ? ' is-active' : ''}${user ? ' is-logged-in' : ''}`}
+            aria-label={
+              user
+                ? `Profil de ${user.prenom} ${user.nom}`
+                : 'Mon profil — Créer un compte ou se connecter'
+            }
+            title={
+              user
+                ? `Connecté : ${user.prenom} ${user.nom}`
+                : 'Créer un compte / Mon profil'
+            }
+          >
+            <Image
+              src={utilisateurIcon}
+              alt=""
+              width={20}
+              height={20}
+              className="profile-icon-img"
+            />
+            {user && (
+              <span className="profile-status-dot" aria-hidden="true" />
+            )}
+          </Link>
         </div>
-        <button className="menu-toggle" type="button" aria-label={open ? 'Fermer le menu' : 'Ouvrir le menu'} aria-expanded={open} onClick={() => setOpen(!open)}><span /><span /></button>
+
+        <button
+          className="menu-toggle"
+          type="button"
+          aria-label={open ? 'Fermer le menu' : 'Ouvrir le menu'}
+          aria-expanded={open}
+          onClick={() => setOpen(!open)}
+        >
+          <span />
+          <span />
+        </button>
       </div>
     </header>
   );
